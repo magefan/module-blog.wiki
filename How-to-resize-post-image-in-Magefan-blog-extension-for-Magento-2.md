@@ -3,8 +3,11 @@
 `
 <?php
    $width = 100;
+
    $height = 150;
 ?>
+
+
 <img src="<?php echo $this->helper('Magefan\Blog\Helper\Image')->init($_post->getFeaturedImg())->resize($width, $height); ?>"  alt="<?php echo $block->escapeHtml($_post->getTitle(), null, true) ?>" />
 `
 
