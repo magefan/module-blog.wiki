@@ -1,5 +1,5 @@
 ## 1. Make Full Backup
-Just in case please make full backup of your Magento 2 file system & Data Base.
+Just in case please make full backup of your Magento 2 file system & the database.
 
 ## 2. Remove Magefan_Blog files
 
@@ -7,7 +7,7 @@ Please connect over FTP or SSH and remove Magefan_Blog extension folder. It can 
  - path_to_your_magento2/app/code/Magefan/Blog
  - path_to_your_magento2/vendor/magefan/module-blog
 
-## 3. Remove all Magefan_Blog information in the Data Base
+## 3. Remove all Magefan_Blog information in the database
 Please run next MySql queries. You can use phpMyAdmin for this purpose.
 
 DELETE FROM `setup_module` WHERE `module` = "Magefan_Blog";
