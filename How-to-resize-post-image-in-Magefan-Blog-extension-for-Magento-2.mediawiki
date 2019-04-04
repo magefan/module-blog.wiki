@@ -1,13 +1,1 @@
-To get resized post image you can use next code in your template files:
-<pre>
- <?php
-   $width = 100;
-   $height = 150;
-   $imageHelper = $this->helper(\Magefan\Blog\Helper\Image::class);
- ?>
-<img
-   src="<?php echo $imageHelper->init($_post->getFeaturedImg())->resize($width, $height); ?>"
-   alt="<?php echo $block->escapeHtml($_post->getTitle(), null, true) ?>" />
-</pre>
-<br/>
-<em>If you are missing Image helper you can get it from git repo.</em>
+Please read this article "Resize blog post images programmatically" (https://magefan.com/blog/resize-blog-post-images-programmatically)
